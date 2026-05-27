@@ -1,0 +1,20 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="inspection-bg" x1="10" y1="8" x2="54" y2="56" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF5FB"/>
+      <stop offset="0.52" stop-color="#FBFDFF"/>
+      <stop offset="1" stop-color="#E8FBFF"/>
+    </linearGradient>
+    <linearGradient id="inspection-stroke" x1="22" y1="19" x2="44" y2="44" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF8AB4"/>
+      <stop offset="1" stop-color="#75DBED"/>
+    </linearGradient>
+  </defs>
+  <rect x="6" y="6" width="52" height="52" rx="18" fill="url(#inspection-bg)"/>
+  <rect x="6.5" y="6.5" width="51" height="51" rx="17.5" stroke="rgba(255,255,255,0.9)"/>
+  <path d="M18 20C22 12 33 9 42 13C48 15 51 20 52 24" stroke="white" stroke-opacity="0.92" stroke-width="4" stroke-linecap="round"/>
+  <rect x="21.5" y="18.5" width="21" height="27" rx="5" fill="white" fill-opacity="0.42" stroke="url(#inspection-stroke)" stroke-width="4"/>
+  <path d="M27 17.5H37" stroke="url(#inspection-stroke)" stroke-width="4" stroke-linecap="round"/>
+  <path d="M26.5 28H37.5" stroke="url(#inspection-stroke)" stroke-width="4" stroke-linecap="round"/>
+  <path d="M26.5 36H34.5" stroke="url(#inspection-stroke)" stroke-width="4" stroke-linecap="round"/>
+</svg>

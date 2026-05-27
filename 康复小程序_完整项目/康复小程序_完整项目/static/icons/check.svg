@@ -1,0 +1,18 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="check-bg" x1="9" y1="8" x2="55" y2="56" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF4FA"/>
+      <stop offset="0.5" stop-color="#FBFDFF"/>
+      <stop offset="1" stop-color="#EAFBFF"/>
+    </linearGradient>
+    <linearGradient id="check-stroke" x1="20" y1="22" x2="44" y2="40" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF86B1"/>
+      <stop offset="1" stop-color="#6EDCED"/>
+    </linearGradient>
+  </defs>
+  <rect x="6" y="6" width="52" height="52" rx="18" fill="url(#check-bg)"/>
+  <rect x="6.5" y="6.5" width="51" height="51" rx="17.5" stroke="rgba(255,255,255,0.9)"/>
+  <path d="M18 19.5C22.5 12.5 33.5 10.5 42 14" stroke="white" stroke-opacity="0.92" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="32" cy="32" r="14" fill="white" fill-opacity="0.48"/>
+  <path d="M22 32.5L28.5 39L42 25.5" stroke="url(#check-stroke)" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
